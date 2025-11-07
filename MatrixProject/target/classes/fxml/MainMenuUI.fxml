@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="MainMenu" prefHeight="500.0" prefWidth="500.0" stylesheets="@css/MainMenuCSS.css, @css/GeneralCSS.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+    <Label id="Label_WindowHeadline" fx:id="Label_WindowHeadline" alignment="CENTER" layoutY="30.0" styleClass="Headline" text="Main Menu" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" />
+   <Button fx:id="Button_StartGame"         onAction="#Button_StartGame_EventHandler"       layoutY="135.0" AnchorPane.leftAnchor="150.0" AnchorPane.rightAnchor="150.79999999999995" mnemonicParsing="false" styleClass="Button" text="Start Game"/>
+   <Button fx:id="Button_ShowHighscore"     onAction="#Button_ShowHighscore_EventHandler"   layoutY="222.0" AnchorPane.leftAnchor="150.0" AnchorPane.rightAnchor="150.79999999999995" mnemonicParsing="false" styleClass="Button" text="Show Highscore"/>
+   <Button fx:id="Button_ShowRanking"       onAction="#Button_ShowRanking_EventHandler"     layoutY="309.0" AnchorPane.leftAnchor="150.0" AnchorPane.rightAnchor="150.79999999999995" mnemonicParsing="false" styleClass="Button" text="Show Ranking"/>
+   <Button fx:id="Button_Exit"              onAction="#Button_Exit_EventHandler"            layoutY="395.0" AnchorPane.leftAnchor="150.0" AnchorPane.rightAnchor="150.79999999999995" mnemonicParsing="false" styleClass="Button" text="Exit"/>
+</AnchorPane>

@@ -1,0 +1,31 @@
+#userInput
+{
+    -fx-border-color: black;
+    -fx-border-radius: 5px;
+    -fx-border-width: 0.5px
+}
+
+.UserInformation
+{
+    -fx-font-family: 'Century Gothic';
+    -fx-font-size: 20pt;
+    -fx-font-style: italic;
+}
+
+.validationResult
+{
+    -fx-font-family: 'Century Gothic';
+    -fx-font-size: 14px;
+    -fx-text-alignment: center;
+    -fx-min-height: 20px;
+}
+
+#Textfield_UserInput
+{
+    -fx-pref-height: 35px;
+}
+
+#Label_ValidationResult
+{
+    -fx-pref-height: 35px;
+}

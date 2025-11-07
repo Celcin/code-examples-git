@@ -1,0 +1,44 @@
+.chooseMapInfo
+{
+    -fx-font-family: 'Century Gothic';
+    -fx-font-size: 16pt;
+    -fx-pref-width: 500px;
+    -fx-text-alignment: center;
+    -fx-font-style: italic;
+}
+
+.ComboBox
+{
+    -fx-font-family: 'Century Gothic';
+    -fx-font-size: 12pt;
+    -fx-border-color: black;
+    -fx-border-width: 1px;
+    -fx-background-color: #93e8ea;
+    -fx-pref-height: 35px;
+    -fx-pref-width: 200px;
+}
+
+.TableHeader
+{
+    -fx-font-family: 'Century Gothic';
+    -fx-font-size: 12pt;
+    -fx-font-weight: bold;
+    -fx-background-color: #eee4ea;
+    -fx-pref-height: 35px;
+    -fx-pref-width: 100px;
+    -fx-text-alignment: center;
+    -fx-font-style: bold;
+    -fx-border-width: 0 0 0.5px 0;
+    -fx-border-color: black;
+}
+
+.TableCell
+{
+    -fx-font-family: 'Century Gothic';
+    -fx-font-size: 12pt;
+    -fx-pref-height: 35px;
+    -fx-pref-width: 100px;
+    -fx-text-alignment: center;
+    -fx-border-width: 0 0 0.5px 0;
+    -fx-border-color: grey;
+}

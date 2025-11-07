@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+
+<AnchorPane prefHeight="500.0" prefWidth="500.0" stylesheets="@css/PersonalHighscoreCSS.css, @css/GeneralCSS.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+    <Label id="Label_WindowHeadline" fx:id="Label_WindowHeadline" alignment="CENTER" layoutX="0" layoutY="30.0" styleClass="Headline" text="Personal Highscore" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" />
+   <Label alignment="CENTER" layoutY="95.0" prefHeight="18.0" prefWidth="247.0" styleClass="chooseMapInfo" stylesheets="@css/PersonalHighscoreCSS.css" text="Please choose a map" />
+   <ComboBox id="mapSelection" fx:id="mapSelection" layoutX="150.0" layoutY="141.0" prefHeight="35.0" prefWidth="150.0" styleClass="ComboBox" onAction="#loadGameDataAfterMapSelection"/>
+
+    <HBox layoutX="50" layoutY="215" prefHeight="35.0" prefWidth="400.0" spacing="0">
+        <Label fx:id="GameDataTableHeaderC1" alignment="CENTER" styleClass="TableHeader" text="Map" />
+        <Label fx:id="GameDataTableHeaderC2" alignment="CENTER" styleClass="TableHeader" text="Highscore" />
+        <Label fx:id="GameDataTableHeaderC3" alignment="CENTER" styleClass="TableHeader" text="Time" />
+        <Label fx:id="GameDataTableHeaderC4" alignment="CENTER" styleClass="TableHeader" text="Date" />
+    </HBox>
+    <HBox layoutX="50" layoutY="250" prefHeight="35.0" prefWidth="400.0" spacing="0">
+        <Label fx:id="GameDataTableR1C1" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR1C2" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR1C3" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR1C4" alignment="CENTER" styleClass="TableCell" text="" />
+    </HBox>
+    <HBox layoutX="50" layoutY="285" prefHeight="35.0" prefWidth="400.0" spacing="0">
+        <Label fx:id="GameDataTableR2C1" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR2C2" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR2C3" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR2C4" alignment="CENTER" styleClass="TableCell" text="" />
+    </HBox>
+    <HBox layoutX="50" layoutY="320" prefHeight="35.0" prefWidth="400.0" spacing="0">
+        <Label fx:id="GameDataTableR3C1" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR3C2" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR3C3" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR3C4" alignment="CENTER" styleClass="TableCell" text="" />
+    </HBox>
+    <HBox layoutX="50" layoutY="355" prefHeight="35.0" prefWidth="400.0" spacing="0">
+        <Label fx:id="GameDataTableR4C1" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR4C2" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR4C3" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR4C4" alignment="CENTER" styleClass="TableCell" text="" />
+    </HBox>
+    <HBox layoutX="50" layoutY="390" prefHeight="35.0" prefWidth="400.0" spacing="0">
+        <Label fx:id="GameDataTableR5C1" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR5C2" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR5C3" alignment="CENTER" styleClass="TableCell" text="" />
+        <Label fx:id="GameDataTableR5C4" alignment="CENTER" styleClass="TableCell" text="" />
+    </HBox>
+</AnchorPane>

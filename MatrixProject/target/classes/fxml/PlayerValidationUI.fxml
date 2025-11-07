@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500.0" prefWidth="500.0" stylesheets="@css/PlayerValidationCSS.css, @css/GeneralCSS.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+   <Label id="Label_WindowHeadline" fx:id="Label_WindowHeadline" alignment="CENTER" layoutY="30.0" styleClass="Headline" text="Welcome" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" />
+   <Label id="Label_UserInformation" fx:id="Label_UserInformation" alignment="CENTER" layoutY="75.0" styleClass="UserInformation" text="Please enter your user name:" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" />
+   <TextField id="Textfield_UserInput" fx:id="Textfield_UserInput" layoutY="126.0" styleClass="textField" AnchorPane.leftAnchor="70.0" AnchorPane.rightAnchor="70.0" />
+   <Label id="Label_ValidationResult" fx:id="Label_ValidationResult" alignment="CENTER" layoutY="178.0" styleClass="validationResult" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" />
+   <Button id="Button_Validate" fx:id="Button_Validate" layoutX="154.0" layoutY="235.0" mnemonicParsing="false" onAction="#Button_Validate_EventHandler" styleClass="Button" text="validate" AnchorPane.leftAnchor="150.0" AnchorPane.rightAnchor="150.0" />
+   <Button id="Button_Continue" fx:id="Button_Continue" disable="true" layoutX="132.0" layoutY="321.0" mnemonicParsing="false" onAction="#Button_Continue_EventHandler" styleClass="Button" text="continue" AnchorPane.leftAnchor="150.0" AnchorPane.rightAnchor="150.0" />
+</AnchorPane>
